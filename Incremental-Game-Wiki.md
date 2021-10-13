@@ -1,0 +1,60 @@
+### Version History
+
+| Time          | Version       | Author        | Changes      |
+| ------------- | ------------- | ------------- |------------- |
+| Sept 9, 2021  | 0.0           | fauzan        | initial doc  |
+| Sept 9, 2021  | 0.1           | fauzan        | membuat reate design layout, auto collect system   |
+| Sept 10, 2021 | 0.2           | fauzan        | menambahkan game manager, button tap coin    |
+| Sept 12, 2021 | 0.3           | fauzan        | menambahkan upgrade level, unlock resource, achievement |
+| Oct 10, 2021 | 0.4           | fauzan        | Local save progress dengan JSON  |
+| Oct 12, 2021 | 0.5           | fauzan        | cloud save progress dengan firebase storage  |
+
+
+### Table Of Contents
+1. [**Version History**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#version-history)
+2. [**Table Of Contens**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#table-of-contents)
+2. [**Introduction**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#1-introduction)
+3. [**Technical Overview**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#2-technical-overview)
+<br/>2.1. Target System Requirements
+<br/>2.2 Tools Used
+<br/>2.3. Engines & Middleware
+<br/>2.4. File Format
+<br/>2.5. Technical Code
+3. **Technical Feature**
+<br/>3.1 Feature A
+<br/>3.2 Feature B
+4. **Technical Design**
+<br/>4.1 System Architecture
+<br/>4.2 Class Diagram
+<br/>4.3 Database Diagram
+5. **Administrative Data**
+<br/>5.1 Server
+<br/>5.2 Database
+<br/>5.3 Other
+6. **Reusable Codes**
+<br/>6.1 FB Module
+<br/>6.2 Blablabla Module
+7. **Other Notes**
+
+## 1 Introduction
+## 2 Technical Overview
+### 2.1 Target System Requirements
+### 2.2 Tools Used
+### 2.3 Engines & Middleware
+### 2.4 File Format
+### 2.5 Technical Code
+## 3 Technical Feature5
+### 3.1 Feature A5
+### 3.2 Feature B6
+## 4 Technical Design6
+### 4.1 System Architecture6
+### 4.2 Class Diagram7
+### 4.3 Database Diagram8
+## 5 Administrative Data8
+### 5.1 Server8
+### 5.2 Database8
+### 5.3 Other8
+## 6 Reusable Codes8
+### 6.1 FB Module8
+### 6.2 Blablabla Module9
+## 7 Other Notes9
