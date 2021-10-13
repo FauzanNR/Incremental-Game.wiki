@@ -18,10 +18,10 @@
 <br/>1.2 [Project Scope](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#12-project-scope)
 2. [**Technical Overview**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#2-technical-overview)
 <br/>2.1 [Target System Requirements](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#21-target-system-requirements)
-<br/>2.2 Tools Used
-<br/>2.3. Engines & Middleware
-<br/>2.4. File Format
-<br/>2.5. Technical Code
+<br/>2.2 [Tools Used](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#22-tools-used)
+<br/>2.3. [Engines & Middleware](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#23-engines--middleware)
+<br/>2.4. [File Format]()
+<br/>2.5. [Technical Code]()
 3. **Technical Feature**
 <br/>3.1 Feature A
 <br/>3.2 Feature B
@@ -69,9 +69,26 @@ Game ini akan mengimplementasikan fitur sebgai berikut:
 
 
 ### 2.3 Engines & Middleware
+Game ini akan dibuat dengan menggunakan Unity game engine. Physics dalam game menggunakan fitur Physics2D.
+
 ### 2.4 File Format
+| Assets          | Format          | Use        |
+| ------------- | ------------- | ------------- |
+| Code          | .cs(C#)       | game code script|
+| Sprite        | .png          | Image sprite and icon|
+| Sound         | .wav          | game SFX   |
+
 ### 2.5 Technical Code
-## 3 Technical Feature5
+| Type          | Description |
+| ------------- | ------------- |
+| Platform      | android, linux, windows |
+| Programming Language | C# |
+
+
+
+## 3 Technical Feature
+
+
 ### 3.1 Feature A5
 ### 3.2 Feature B6
 ## 4 Technical Design6
