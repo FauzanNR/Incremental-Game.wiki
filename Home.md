@@ -1,4 +1,4 @@
-# Welcome to the Incremental-Game wiki
+Version History
 
 | Time          | Version       | Author        | Changes      |
 | ------------- | ------------- | ------------- |------------- |
