@@ -55,6 +55,7 @@ Game ini akan mengimplementasikan fitur sebgai berikut:
 ### 2.1 Target System Requirements
 * Android : API level 16/Jelly Bean, 1GB RAM, 1280 x 800
 * Windows: Windows 7, 1GB RAM, 768x1024
+* Linux: Ubuntu 2018, 1GB RAM, 768x1024
 ### 2.2 Tools Used
 ### 2.3 Engines & Middleware
 ### 2.4 File Format
