@@ -11,11 +11,13 @@
 
 
 ### Table Of Contents
-1. [**Version History**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#version-history)
-2. [**Table Of Contens**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#table-of-contents)
-2. [**Introduction**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#1-introduction)
-3. [**Technical Overview**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#2-technical-overview)
-<br/>2.1. Target System Requirements
+   [**Version History**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#version-history)<br/>
+   [**Table Of Contens**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#table-of-contents)
+1. [**Introduction**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#1-introduction)
+<br/>1.1 Purpose & Objective
+<br/>1.2 Project Scope
+2. [**Technical Overview**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#2-technical-overview)
+<br/>2.1 Target System Requirements
 <br/>2.2 Tools Used
 <br/>2.3. Engines & Middleware
 <br/>2.4. File Format
@@ -37,8 +39,22 @@
 7. **Other Notes**
 
 ## 1 Introduction
+Incremental game adalah game hyper casual dimana player diminta untuk menggunkan resource yang ada untuk dilipat gandakan dan mendapatkan achievement
+
+### 1.1 Purpose & Objective
+Target pasar dari incremental game adalah player casual maupun hyper casual terutama player yang memiliki waktu sempit untuk bermain game. Objective dari game ini adalah untuk mengunmpulkan coin sebanyak-banyaknya.
+
+### 1.2 Project Scope
+Game ini akan mengimplementasikan fitur sebgai berikut:
+* Collect coin
+* Unlock resources
+* Upgrade level
+* Save progress local and cloud(firebase storage)
+
 ## 2 Technical Overview
 ### 2.1 Target System Requirements
+* Android : API level 16/Jelly Bean, 1GB RAM, 1280 x 800
+* Windows: Windows 7, 1GB RAM, 768x1024
 ### 2.2 Tools Used
 ### 2.3 Engines & Middleware
 ### 2.4 File Format
