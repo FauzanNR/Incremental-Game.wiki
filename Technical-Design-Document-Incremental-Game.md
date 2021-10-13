@@ -13,11 +13,11 @@
 ### Table Of Contents
    [**Version History**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#version-history)<br/>
    [**Table Of Contens**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#table-of-contents)
-1. [**Introduction**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#1-introduction)
-<br/>1.1 Purpose & Objective
-<br/>1.2 Project Scope
+1. [**Introduction**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#1-introduction)
+<br/>1.1 [Purpose & Objective](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#11-purpose--objective)
+<br/>1.2 [Project Scope](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#12-project-scope)
 2. [**Technical Overview**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#2-technical-overview)
-<br/>2.1 Target System Requirements
+<br/>2.1 [Target System Requirements](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#21-target-system-requirements)
 <br/>2.2 Tools Used
 <br/>2.3. Engines & Middleware
 <br/>2.4. File Format
