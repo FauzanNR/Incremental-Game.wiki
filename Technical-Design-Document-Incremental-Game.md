@@ -11,8 +11,8 @@
 
 
 ### Table Of Contents
-   [**Version History**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#version-history)<br/>
-   [**Table Of Contens**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#table-of-contents)
+   [**Version History**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#version-history)<br/>
+   [**Table Of Contens**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#table-of-contents)
 1. [**Introduction**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#1-introduction)
 <br/>1.1 Purpose & Objective
 <br/>1.2 Project Scope
