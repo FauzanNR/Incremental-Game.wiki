@@ -3,7 +3,7 @@
 | Time          | Version       | Author        | Changes      |
 | ------------- | ------------- | ------------- |------------- |
 | Sept 9, 2021  | 0.0           | fauzan        | initial doc  |
-| Sept 9, 2021  | 0.1           | fauzan        | membuat reate design layout, auto collect system   |
+| Sept 9, 2021  | 0.1           | fauzan        | membuat design layout, auto collect system   |
 | Sept 10, 2021 | 0.2           | fauzan        | menambahkan game manager, button tap coin    |
 | Sept 12, 2021 | 0.3           | fauzan        | menambahkan upgrade level, unlock resource, achievement |
 | Oct 10, 2021 | 0.4           | fauzan        | Local save progress dengan JSON  |
@@ -20,8 +20,8 @@
 <br/>2.1 [Target System Requirements](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#21-target-system-requirements)
 <br/>2.2 [Tools Used](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#22-tools-used)
 <br/>2.3. [Engines & Middleware](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#23-engines--middleware)
-<br/>2.4. [File Format]()
-<br/>2.5. [Technical Code]()
+<br/>2.4. [File Format](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#24-file-format)
+<br/>2.5. [Technical Code](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#25-technical-code)
 3. **Technical Feature**
 <br/>3.1 Feature A
 <br/>3.2 Feature B
