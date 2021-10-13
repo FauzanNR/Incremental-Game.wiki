@@ -53,10 +53,21 @@ Game ini akan mengimplementasikan fitur sebgai berikut:
 
 ## 2 Technical Overview
 ### 2.1 Target System Requirements
-* Android : API level 16/Jelly Bean, 1GB RAM, 1280 x 800
-* Windows: Windows 7, 1GB RAM, 768x1024
-* Linux: Ubuntu 2018, 1GB RAM, 768x1024
+* Android : API level 16/Jelly Bean, 1GB RAM, 480×800
+* Windows: Windows 7, 1GB RAM, 1280x768
+* Linux: Ubuntu 2018, 1GB RAM, 1280x768
+
 ### 2.2 Tools Used
+| User          | Tool          | Use        |
+| ------------- | ------------- | ------------- |
+| Programmer    | Unity v2018.3.3f | Engine      |
+| Programmer    | Java JDK v8  |  Java compiler  |
+| Programmer    | Android SDK Tools v26.1.1 | android compiler  |
+| Programmer    | Android NDK Tools vr16b | android compiler  |
+| Programmer    | Linux Standalone unity module  |  Linux compiler  |
+| Programmer    | Windows Standalone unity module  |  Windows compiler  |
+
+
 ### 2.3 Engines & Middleware
 ### 2.4 File Format
 ### 2.5 Technical Code
