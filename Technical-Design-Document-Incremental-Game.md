@@ -22,8 +22,9 @@
 <br/>2.3. [Engines & Middleware](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#23-engines--middleware)
 <br/>2.4. [File Format](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#24-file-format)
 <br/>2.5. [Technical Code](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#25-technical-code)
-3. **Technical Feature**
-<br/>3.1 Feature A
+3. [**Technical Feature**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#3-technical-feature)
+<br/>3.1 [Tap to CollectFeature](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#31-tap-to-collect-feature)
+<br/>3.1.2 [Implementation - coin tap area]()
 <br/>3.2 Feature B
 4. **Technical Design**
 <br/>4.1 System Architecture
