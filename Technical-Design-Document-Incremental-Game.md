@@ -16,7 +16,7 @@
 1. [**Introduction**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#1-introduction)
 <br/>1.1 [Purpose & Objective](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#11-purpose--objective)
 <br/>1.2 [Project Scope](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#12-project-scope)
-2. [**Technical Overview**](https://github.com/FauzanNR/Incremental-Game/wiki/Table-of-Contents/_edit#2-technical-overview)
+2. [**Technical Overview**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#2-technical-overview)
 <br/>2.1 [Target System Requirements](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#21-target-system-requirements)
 <br/>2.2 [Tools Used](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#22-tools-used)
 <br/>2.3. [Engines & Middleware](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#23-engines--middleware)
@@ -89,7 +89,11 @@ Game ini akan dibuat dengan menggunakan Unity game engine. Physics dalam game me
 ## 3 Technical Feature
 
 
-### 3.1 Feature A5
+### 3.1 Tap to Collect Feature
+Player mengetuk coin untuk menambah jumlah koin
+####3.1.2 Implementation - coin tap area
+game object coin akan di berikan function OnPointerDown yang dapat menerima input tap player
+
 ### 3.2 Feature B6
 ## 4 Technical Design6
 ### 4.1 System Architecture6
