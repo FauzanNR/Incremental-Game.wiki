@@ -82,7 +82,7 @@ Game ini akan dibuat dengan menggunakan Unity game engine. Physics dalam game me
 ### 2.5 Technical Code
 | Type          | Description |
 | ------------- | ------------- |
-| Platform      | android, linux, windows |
+| Platform      | android, Linux, windows |
 | Programming Language | C# |
 
 
@@ -92,10 +92,23 @@ Game ini akan dibuat dengan menggunakan Unity game engine. Physics dalam game me
 
 ### 3.1 Tap to Collect Feature
 Player mengetuk coin untuk menambah jumlah koin
-####3.1.2 Implementation - coin tap area
+#### 3.1.1 Implementation - coin tap area
 game object coin akan di berikan function OnPointerDown yang dapat menerima input tap player
+#### 3.1.2 Selected Implementation
+Game object diberikan OnPointerDown function
 
-### 3.2 Feature B6
+### 3.2 Unlock Achivement Feature
+Player membuka achivement dengan coin
+#### 3.2.1 Implementation - onclick Pop-up achivement
+game object button memanggil pop-up animation ketika unlock achivement
+#### 3.2.1 Implementation - onclick 
+
+
+### 3.3 Auto collect
+
+### 3.4 save progress
+
+
 ## 4 Technical Design6
 ### 4.1 System Architecture6
 ### 4.2 Class Diagram7
