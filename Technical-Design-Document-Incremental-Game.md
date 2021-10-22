@@ -135,12 +135,16 @@ menyimpan data progress player ke local dan cloud storage
 ## 4 Technical Design
 ### 4.1 Class Diagram
 ![](https://github.com/FauzanNR/Incremental-Game/blob/main/wiki_data/ClassDiagram1.png)
-### 4.2 Database Diagram8
-## 5 Administrative Data8
-### 5.1 Server8
-### 5.2 Database8
-### 5.3 Other8
-## 6 Reusable Codes8
-### 6.1 FB Module8
-### 6.2 Blablabla Module9
-## 7 Other Notes9
+
+## 5 Administrative Data
+### 5.1 Firebase
+Item	|   Value      |   Note|
+| ------------- | ------------- | ------------- | 
+| Google account   | fauzannur.fnr@gmail.com | |
+|username | fauzanbase| dummy data |
+|password | fauzanbase| dummy data |
+## 6 Reusable Codes
+* TapText.cs : Digunakan untuk menampilkan teks ketika player meng-klik coin.
+* AnalysisManager.cs : Digunakan untuk menganalisis game dan para player yang sedang online.
+## 7 Other Notes
+Wiki ini di tujukan untuk dokumentasi incremental game dan juga sebagai tugas Study Independent Bidang pengembangan game Agate Academy
