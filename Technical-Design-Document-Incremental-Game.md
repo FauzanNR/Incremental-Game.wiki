@@ -98,19 +98,36 @@ game object coin akan di berikan function OnPointerDown yang dapat menerima inpu
 Game object diberikan OnPointerDown function
 
 ### 3.2 Unlock Achivement Feature
-Player membuka achivement dengan coin
-#### 3.2.1 Implementation - onclick Pop-up achivement
+Player membuka achivement berdasarkan jumlah coin yang mereka punya
+#### 3.2.1 Implementation - onclick unlock and Pop-up achivement
 game object button memanggil pop-up animation ketika unlock achivement
-#### 3.2.1 Implementation - onclick 
+#### 3.2.2 Implementation - onclick unlock achivement
+game object button akan membuka achivement setelah di click
+#### 3.2.3 Selected implementation
+game object button menggunkan onclick an pop animation
 
 
 ### 3.3 Auto collect
+coin player akan bertambah tiap detik
+#### 3.3.1 Implementation - Collect every second
+setiap detik coin plyar akan bertambah dengan menambahkan Time.deltaTime pada game manager untuk menghitung detik.
+#### 3.3.2 Selected Implementation
+coin akan bertambah tiap detik dengan menghitung delta time
+
 
 ### 3.4 save progress
+Menyimpan data progress player kedalam storage agar dapat di load kembali setelah keluar
+#### 3.4.1 Implementation - save to local
+membuat static class yang menyimpan data progress player dan di convert menjadi JSON dan di simpan di PlayerPreferences
+#### 3.4.2 Implementation - save to cloud
+membuat static class yang menyimpan data progress player dan di convert menjadi JSON dan di upload ke firebase-firestorage
+#### 3.4.3 Implementation - save to local & cloud
+membuat static class yang menyimpan data progress player dan di convert menjadi JSON di simpan di PlayerPreferences kemudian di upload ke firebase-firestorage setiap 5 detik
+#### 3.4.5 selected Implementation
+menyimpan data progress player ke local dan cloud storage
 
-
-## 4 Technical Design6
-### 4.1 System Architecture6
+## 4 Technical Design
+### 4.1 System Architecture
 ### 4.2 Class Diagram7
 ### 4.3 Database Diagram8
 ## 5 Administrative Data8
