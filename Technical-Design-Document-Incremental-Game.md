@@ -135,7 +135,8 @@ menyimpan data progress player ke local dan cloud storage
 ## 4 Technical Design
 ### 4.1 Class Diagram
 ![](https://github.com/FauzanNR/Incremental-Game/blob/main/wiki_data/ClassDiagram1.png)
-
+### 4.2 Activity Diagram
+![](https://github.com/FauzanNR/Incremental-Game/blob/main/wiki_data/activitydig.png)
 ## 5 Administrative Data
 ### 5.1 Firebase
 Item	|   Value      |   Note|
