@@ -24,8 +24,14 @@
 <br/>2.5. [Technical Code](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#25-technical-code)
 3. [**Technical Feature**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#3-technical-feature)
 <br/>3.1 [Tap to CollectFeature](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#31-tap-to-collect-feature)
-<br/>3.1.2 [Implementation - coin tap area]()
-<br/>3.2 Feature B
+<br/>3.1.1 [Implementation - coin tap area](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#311-implementation---coin-tap-area)
+<br/>3.1.2 [Selected Implementation](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#312-selected-implementation)
+<br/>3.2 [Unlock Achivement Feature ](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#32-unlock-achivement-feature)
+<br/>3.2.1 [Implementation - OnClick Unlock and Pop-up achivement](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#321-implementation---onclick-unlock-and-pop-up-achivement)
+<br/>3.2.2 [Implementation - onclick unlock achivement](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#322-implementation---onclick-unlock-achivement)
+<br/>3.2.3 [Selected Implementation](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#323-selected-implementation)
+<br/>
+
 4. **Technical Design**
 <br/>4.1 System Architecture
 <br/>4.2 Class Diagram
