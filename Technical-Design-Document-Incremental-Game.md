@@ -42,7 +42,7 @@
 4. [**Technical Design**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#4-technical-design)
 <br/>4.1 [Class Diagram](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#41-class-diagram)
 <br/>4.2 [Activity Diagram](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#42-activity-diagram)
-5. **Administrative Data**
+5. [**Administrative Data**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#5-administrative-data)
 <br/>5.1 [Firebase](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#51-firebase)
 6. [**Reusable Codes**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#6-reusable-codes)
 7. [**Other Notes**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#7-other-notes)
