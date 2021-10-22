@@ -30,20 +30,22 @@
 <br/>3.2.1 [Implementation - OnClick Unlock and Pop-up achivement](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#321-implementation---onclick-unlock-and-pop-up-achivement)
 <br/>3.2.2 [Implementation - onclick unlock achivement](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#322-implementation---onclick-unlock-achivement)
 <br/>3.2.3 [Selected Implementation](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#323-selected-implementation)
-<br/>
+<br/>3.3 [Auto collect](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#33-auto-collect)
+<br/>3.3.1 [Implementation - Collect every second](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#331-implementation---collect-every-second)
+<br/>3.3.2 [Selected Implementation](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#332-selected-implementation)
+<br/>3.4 [save progress](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#34-save-progress)
+<br/>3.4.1 [Implementation - save to local](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#341-implementation---save-to-local)
+<br/>3.4.2 [Implementation - save to cloud](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#341-implementation---save-to-cloud)
+<br/>3.4.3 [Implementation - save to local & cloud](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#343-implementation---save-to-local--cloud)
+<br/>3.4.5 [selected Implementation](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#345-selected-implementation)
 
-4. **Technical Design**
-<br/>4.1 System Architecture
-<br/>4.2 Class Diagram
-<br/>4.3 Database Diagram
+4. [**Technical Design**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#4-technical-design)
+<br/>4.1 [Class Diagram](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#41-class-diagram)
+<br/>4.2 [Activity Diagram](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#42-activity-diagram)
 5. **Administrative Data**
-<br/>5.1 Server
-<br/>5.2 Database
-<br/>5.3 Other
-6. **Reusable Codes**
-<br/>6.1 FB Module
-<br/>6.2 Blablabla Module
-7. **Other Notes**
+<br/>5.1 [Firebase](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#51-firebase)
+6. [**Reusable Codes**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#6-reusable-codes)
+7. [**Other Notes**](https://github.com/FauzanNR/Incremental-Game/wiki/Technical-Design-Document-Incremental-Game#7-other-notes)
 
 ## 1 Introduction
 Incremental game adalah game hyper casual dimana player diminta untuk menggunkan resource yang ada untuk dilipat gandakan dan mendapatkan achievement
