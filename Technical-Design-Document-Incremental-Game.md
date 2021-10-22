@@ -134,7 +134,7 @@ menyimpan data progress player ke local dan cloud storage
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
-[](https://drive.google.com/file/d/1yLKLYVrv5X4MaSXh98z2yf152vDKLN34/view?usp=sharing)
+![](https://github.com/FauzanNR/Incremental-Game/blob/main/wiki_data/ClassDiagram1.png)
 ### 4.2 Database Diagram8
 ## 5 Administrative Data8
 ### 5.1 Server8
