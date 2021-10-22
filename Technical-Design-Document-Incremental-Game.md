@@ -133,9 +133,9 @@ membuat static class yang menyimpan data progress player dan di convert menjadi 
 menyimpan data progress player ke local dan cloud storage
 
 ## 4 Technical Design
-### 4.1 System Architecture
-### 4.2 Class Diagram7
-### 4.3 Database Diagram8
+### 4.1 Class Diagram
+![](https://drive.google.com/file/d/1yLKLYVrv5X4MaSXh98z2yf152vDKLN34/view?usp=sharing)
+### 4.2 Database Diagram8
 ## 5 Administrative Data8
 ### 5.1 Server8
 ### 5.2 Database8
